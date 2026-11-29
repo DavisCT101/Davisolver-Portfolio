@@ -1,0 +1,24 @@
+{
+  "updated": "2026-11-29T00:00:00.000Z",
+  "now": [
+    {
+      "t": "Davisolver portfolio",
+      "d": "Building my own portfolio site with an admin panel so I can update it from my phone.",
+      "s": "In progress",
+      "p": 70,
+      "g": "HTML, CSS, JavaScript"
+    },
+    {
+      "t": "DFC website",
+      "d": "Songs section with YouTube videos that sync from the song name.",
+      "s": "Testing",
+      "p": 90,
+      "g": "Vercel, yt-dlp, YouTube API"
+    }
+  ],
+  "works": [
+    { "t": "Restaurant Website", "d": "Professional website for a company, using HTML, CSS, JavaScript, Figma, Database and others.", "i": "assets/img/work-img-5.png", "l": "#" },
+    { "t": "Design For Agriculture", "d": "Professional website for a company, using HTML, CSS, JavaScript, Figma, Database and others.", "i": "assets/img/work-img-3.png", "l": "#" },
+    { "t": "DFC Website", "d": "Church dance ministry website with an admin panel, photo albums and a songs player.", "i": "assets/img/dfcPhoto.png", "l": "https://dfcdancers.vercel.app/" }
+  ]
+}

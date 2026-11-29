@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Need a scalable web app fast? I'm a full-stack developer turning complex ideas into high-performance digital products. Explore my work and start your project today."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="shortcut icon"
+      href="assets/img/favicon.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>Davisolver | Full-Stack Developer</title>
+  </head>
+  <body>
+    <!--==================== HEADER & NAV ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="#home" class="nav__logo">Davisolver</a>
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li><a href="#home" class="nav__link active-link">Home</a></li>
+            <li><a href="#work" class="nav__link">Works</a></li>
+            <li><a href="#service" class="nav__link">My Services</a></li>
+            <li><a href="#skills" class="nav__link">Skills</a></li>
+            <li><a href="#contact" class="nav__contact">Contact me</a></li>
+          </ul>
+          <button class="nav__close" id="nav-close" aria-label="Close menu">
+            <i class="ri-close-large-line"></i>
+          </button>
+        </div>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">
+          <i class="ri-menu-line"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+        <div class="blob-small"></div>
+        <div class="blob-small"></div>
+        <div class="home__container container grid">
+          <div class="home__data">
+            <h3 class="home__subtitle">Hi! I'm Davis - Based in Kirinyaga</h3>
+            <h1 class="home__title">
+              Creative Designer &amp; <br /><span id="home-typed"></span>
+            </h1>
+            <p class="home__description">
+              I build designs and websites that solve problems, inspiring
+              success.
+            </p>
+          </div>
+          <div class="home__images">
+            <div class="home__box-1"></div>
+            <div class="home__box-2"></div>
+            <div class="home__box-3"></div>
+            <img
+              src="assets/img/home-img1.png"
+              alt="Portrait of Davis"
+              class="home__img"
+            />
+            <div class="home__circle">
+              <span class="home__text" id="home-text"
+                >EXPLORE - MORE - LET'S -</span
+              >
+              <a href="#about" class="home__arrow" aria-label="Scroll to about"
+                ><i class="ri-arrow-down-line"></i
+              ></a>
+            </div>
+            <div class="blob-big"></div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+        <div class="about__container container grid">
+          <h2 class="about__title">
+            About Me: Young developer who enjoys <span>web design</span> and
+            <span>development</span>, passionate about my work, disciplined, and
+            successful.
+          </h2>
+          <div class="about__data">
+            <p>
+              If you have a project in mind, check out my work and contact me to
+              work together. Best of luck!
+            </p>
+            <a href="#contact" class="button"
+              >Contact me <i class="ri-arrow-right-line"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== WORK ====================-->
+      <section class="work section" id="work">
+        <h2 class="section__title">View My <span>Work</span></h2>
+        <div class="container">
+          <div class="swiper work__swiper">
+            <div class="swiper-wrapper" id="work-list"></div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </section>
+
+      <!--==================== CURRENTLY WORKING ON (edited from admin.html) ====================-->
+      <section class="now section" id="now">
+        <h2 class="section__title">Currently <span>Working On</span></h2>
+        <p class="section__text" id="now-updated"></p>
+        <div class="now__grid container grid" id="now-list"></div>
+      </section>
+
+      <!--==================== SERVICES ====================-->
+      <section class="services section" id="service">
+        <h2 class="section__title">My <span>Services</span></h2>
+        <div class="services__list container" id="services-list"></div>
+      </section>
+
+      <!--==================== SKILLS ====================-->
+      <section class="skills section" id="skills">
+        <h2 class="section__title">My <span>Skills</span></h2>
+        <p class="section__text">
+          My skills are those I've learned and developed over the years. By
+          studying, focusing, and being consistent in what I love most.
+        </p>
+        <div class="skills__list container" id="skills-list"></div>
+      </section>
+
+      <!--==================== TESTIMONIALS ====================-->
+      <section class="testimonials section">
+        <h2 class="section__title">What <span>They Say</span></h2>
+        <div class="testimonials__wrap">
+          <div class="testimonials__track" id="testimonials-track"></div>
+        </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+        <h2 class="section__title">Contact <span>Me</span></h2>
+        <div class="contact__container container grid">
+          <form class="contact__form grid" id="contact-form">
+            <!-- Get your free key at web3forms.com and paste it below -->
+            <input
+              type="hidden"
+              name="access_key"
+              value="932f50df-2a33-4912-bf7c-3d2594ae2a0b"
+            />
+            <input
+              type="hidden"
+              name="subject"
+              value="Davisolver portfolio"
+            />
+            <input
+              type="hidden"
+              name="from_name"
+              value="Davisolver Portfolio"
+            />
+            <input
+              type="checkbox"
+              name="botcheck"
+              style="display: none"
+              tabindex="-1"
+              autocomplete="off"
+            />
+            <input
+              type="text"
+              name="name"
+              placeholder="Name"
+              aria-label="Name"
+              required
+            />
+            <input
+              type="email"
+              name="email"
+              placeholder="Email"
+              aria-label="Email"
+              required
+            />
+            <textarea
+              name="message"
+              placeholder="Message"
+              aria-label="Message"
+              required
+            ></textarea>
+            <button type="submit" class="button" id="contact-btn">
+              Send Message <i class="ri-arrow-right-line"></i>
+            </button>
+            <p class="contact__msg" id="contact-msg" role="status"></p>
+          </form>
+          <div class="contact__info grid">
+            <a href="mailto:davisolvermarketing@gmail.com" class="contact__card"
+              ><i class="ri-mail-line"></i>
+              <div>
+                <h3>Email</h3>
+                <p>davisolvermarketing@gmail.com</p>
+              </div>
+              <span class="contact__go"
+                ><i class="ri-arrow-right-up-line"></i></span
+            ></a>
+            <a href="tel:+254111255181" class="contact__card"
+              ><i class="ri-phone-line"></i>
+              <div>
+                <h3>Phone number</h3>
+                <p>+254 111 255 181</p>
+              </div>
+              <span class="contact__go"
+                ><i class="ri-arrow-right-up-line"></i></span
+            ></a>
+            <a href="#contact" class="contact__card"
+              ><i class="ri-map-pin-line"></i>
+              <div>
+                <h3>Location</h3>
+                <p>Kirinyaga, Kenya</p>
+              </div>
+              <span class="contact__go"
+                ><i class="ri-arrow-right-up-line"></i></span
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__container container grid">
+        <h2 class="footer__title">
+          Collaborate with Davis and start your journey in creative design
+          today.
+        </h2>
+        <div class="footer__right">
+          <ul class="footer__links">
+            <li><a href="#work">Work</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+          </ul>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"
+              ><i class="ri-facebook-circle-line"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="ri-instagram-line"></i
+            ></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="ri-linkedin-box-line"></i
+            ></a>
+            <a href="#" aria-label="GitHub"><i class="ri-github-line"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="footer__copy">&copy; All Rights Reserved By Davisolver</p>
+    </footer>
+
+    <a href="#home" class="scrollup" id="scroll-up" aria-label="Back to top"
+      ><i class="ri-arrow-up-line"></i
+    ></a>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
