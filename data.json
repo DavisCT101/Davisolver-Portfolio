@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-01T00:00:00.000Z",
+  "updated": "2027-01-01T02:24:45.708Z",
   "now": [
     {
       "t": "Wall Art website",
       "d": "Helping people preview pictures on their own walls.",
       "s": "In progress",
-      "p": 60,
-      "g": "HTML, CSS, JavaScript"
+      "p": "50",
+      "g": "React,  nodejs"
     },
     {
       "t": "DFC website",
       "d": "Songs section with YouTube videos that sync from the song name.",
       "s": "Testing",
-      "p": 90,
-      "g": "Vercel, yt-dlp, YouTube API"
+      "p": "75",
+      "g": "Vercel, yt-dlp, YouTube API, books fetching, authentication "
     }
   ],
   "works": [
@@ -26,13 +26,13 @@
     {
       "t": "Wall Art",
       "d": "Wall art picture site that helps you see how a picture will look in your home or workspace.",
-      "i": "assets/img/wallart.png",
+      "i": "assets/img/1798768731222-Screenshot_20270101_044935.jpg",
       "l": "https://wall-art-rho.vercel.app/"
     },
     {
       "t": "UniSort",
       "d": "Sorts big university timetables to find class and exam times by course.",
-      "i": "assets/img/unisort.png",
+      "i": "assets/img/1798768762832-Screenshot_20270101_045043.jpg",
       "l": "https://unisort.vercel.app/#ex"
     }
   ],
@@ -86,16 +86,16 @@
   ],
   "testimonials": [
     {
-      "n": "Sara Ther",
-      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+      "n": "Victor otieno",
+      "q": "This young man solved our problem of sorting through the whole school time table just to find our course and unit in the timetable. That process was very tiresome and by building unisort, finding all your units. "
     },
     {
-      "n": "Elemar Rice",
-      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+      "n": "Victoria Wangari",
+      "q": "Davis built us a salon booking system where customers can see available times and book for themselves. It tells them about new hairstyles and reminds them when it predicts they're due for their next hair appointment."
     },
     {
-      "n": "Rita Trent",
-      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+      "n": "Brian Kamau",
+      "q": "Davis is indeed a solver. Before we met him, our internet always had problems even after paying higher mbps.He came and set up our network and explained the problems in simple terms. Our connection is more reliable, and we now know who to call for help incase of any maintenance."
     }
   ],
   "certificates": [
@@ -115,7 +115,7 @@
     }
   ],
   "profile": {
-    "intro": "Hi! I'm Davis - Based in Kirinyaga",
+    "intro": "Hi! I'm Davis - Based in Kiambu ",
     "headline": "Creative Designer &",
     "roles": "Network Engineer, Web Developer, SEO Specialist",
     "desc": "I build designs and websites that solve problems, inspiring success.",
