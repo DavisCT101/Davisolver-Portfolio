@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:24:45.708Z",
+  "updated": "2027-01-01T07:31:50.807Z",
   "now": [
     {
       "t": "Wall Art website",
@@ -18,12 +18,6 @@
   ],
   "works": [
     {
-      "t": "DFC Website",
-      "d": "Church dance ministry website with an admin panel, photo albums and a songs player.",
-      "i": "assets/img/dfcPhoto.png",
-      "l": "https://dfcdancers.vercel.app/"
-    },
-    {
       "t": "Wall Art",
       "d": "Wall art picture site that helps you see how a picture will look in your home or workspace.",
       "i": "assets/img/1798768731222-Screenshot_20270101_044935.jpg",
@@ -34,6 +28,12 @@
       "d": "Sorts big university timetables to find class and exam times by course.",
       "i": "assets/img/1798768762832-Screenshot_20270101_045043.jpg",
       "l": "https://unisort.vercel.app/#ex"
+    },
+    {
+      "t": "DFC Website",
+      "d": "Church dance ministry website with an admin panel, photo albums and a songs player.",
+      "i": "assets/img/dfcPhoto.png",
+      "l": "https://dfcdancers.vercel.app/"
     }
   ],
   "services": [
