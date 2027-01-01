@@ -1023,6 +1023,7 @@ img {
   .home .blob-small:nth-child(2) {
     top: 21rem;
   }
+  
   .about__container {
     grid-template-columns: 1.6fr 1fr;
     align-items: center;
@@ -1052,3 +1053,28 @@ img {
     animation: none;
   }
 }
+
+/*=============== FLOATING PILL NAV ===============*/
+.header,.bg-header{background:none;backdrop-filter:none}
+.nav{height:3.75rem;margin-top:.6rem;padding:0 1.25rem;border:1px solid var(--first-color);border-radius:4rem;background:color-mix(in srgb,var(--black-color) 88%,transparent)}
+.nav__logo{display:flex;align-items:center;gap:.5rem;font-size:1.5rem}
+.nav__logo img{height:2.25rem}
+.nav__actions{display:flex;gap:1.25rem;align-items:center}
+.nav__toggle{background:none;border:0;color:var(--white-color);font-size:1.5rem;cursor:pointer}
+@media (width > 1150px){.nav__menu{margin-left:auto;margin-right:1.5rem}.nav__list{flex-direction:row;align-items:center;column-gap:2rem}.nav__close,.nav__toggle{display:none}}
+@media (width <= 1150px){
+ .nav__menu{background:var(--black-color);backdrop-filter:none;border-left:1px solid var(--first-color);overflow-y:auto}
+ .nav__menu.show-menu{box-shadow:0 0 0 100vmax rgb(0 0 0/.65)}
+}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.cert__card{padding:1.25rem;border-radius:1.25rem;display:grid;gap:.4rem;align-content:start}
+.cert__card img{width:100%;border-radius:.75rem}
+.cert__card a{color:var(--first-color)}
+
+/*=============== ABOUT ===============*/
+.about .about__container{display:grid;grid-template-columns:1fr;gap:1.5rem;text-align:left}
+.about .about__title{font-size:var(--bigger-font-size);line-height:1.2;max-width:18ch;margin:0;text-align:left}
+.about .about__data{display:block;max-width:60ch;margin:0;text-align:left;color:var(--text-color);line-height:1.8}
+.about__cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1.25rem;margin-top:1rem;padding:1.75rem;border-radius:2rem;border:1px solid var(--first-color);background:linear-gradient(120deg,var(--container-color),hsl(var(--hue),45%,14%))}
+.about__cta h3{font-size:var(--h2-font-size);margin-bottom:.4rem}
+.about__cta p{max-width:46ch}

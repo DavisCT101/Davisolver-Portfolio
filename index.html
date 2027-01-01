@@ -29,22 +29,21 @@
     <!--==================== HEADER & NAV ====================-->
     <header class="header" id="header">
       <nav class="nav container">
-        <a href="#home" class="nav__logo">Davisolver</a>
+        <a href="#home" class="nav__logo"><img src="assets/img/favicon.png" alt="" onerror="this.remove()">Davisolver</a>
         <div class="nav__menu" id="nav-menu">
           <ul class="nav__list">
             <li><a href="#home" class="nav__link active-link">Home</a></li>
             <li><a href="#work" class="nav__link">Works</a></li>
             <li><a href="#service" class="nav__link">My Services</a></li>
             <li><a href="#skills" class="nav__link">Skills</a></li>
-            <li><a href="#contact" class="nav__contact">Contact me</a></li>
+            <li><a href="#certificates" class="nav__link">Certificates</a></li>
+<li><a href="#contact" class="nav__contact">Contact me</a></li>
           </ul>
           <button class="nav__close" id="nav-close" aria-label="Close menu">
             <i class="ri-close-large-line"></i>
           </button>
         </div>
-        <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">
-          <i class="ri-menu-line"></i>
-        </button>
+        <div class="nav__actions"><button class="nav__toggle" id="nav-toggle" aria-label="Open menu"><i class="ri-menu-line"></i></button></div>
       </nav>
     </header>
 
@@ -88,20 +87,17 @@
 
       <!--==================== ABOUT ====================-->
       <section class="about section" id="about">
-        <div class="about__container container grid">
-          <h2 class="about__title">
-            About Me: Young developer who enjoys <span>web design</span> and
-            <span>development</span>, passionate about my work, disciplined, and
-            successful.
-          </h2>
+        <div class="about__container container">
+          <h2 class="about__title">I turn ideas into websites people <span>enjoy using</span>.</h2>
           <div class="about__data">
-            <p>
-              If you have a project in mind, check out my work and contact me to
-              work together. Best of luck!
-            </p>
-            <a href="#contact" class="button"
-              >Contact me <i class="ri-arrow-right-line"></i
-            ></a>
+            <p>I'm Davis, a developer and designer from Kirinyaga with a networking background. From first sketch to live site, I build clean, fast, mobile-friendly websites that help you stand out.</p>
+          </div>
+          <div class="about__cta">
+            <div>
+              <h3>Have a project in mind?</h3>
+              <p>Tell me what you need, and let's turn it into something you're proud to share.</p>
+            </div>
+            <a href="#contact" class="button">Start your project <i class="ri-arrow-right-line"></i></a>
           </div>
         </div>
       </section>
@@ -138,6 +134,11 @@
           studying, focusing, and being consistent in what I love most.
         </p>
         <div class="skills__list container" id="skills-list"></div>
+      </section>
+
+      <section class="section" id="certificates">
+        <h2 class="section__title">My <span>Certificates</span></h2>
+        <div class="certs container" id="certs-list"></div>
       </section>
 
       <!--==================== TESTIMONIALS ====================-->

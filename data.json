@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29T00:00:00.000Z",
+  "updated": "2027-01-01T00:00:00.000Z",
   "now": [
     {
-      "t": "Davisolver portfolio",
-      "d": "Building my own portfolio site with an admin panel so I can update it from my phone.",
+      "t": "Wall Art website",
+      "d": "Helping people preview pictures on their own walls.",
       "s": "In progress",
-      "p": 70,
+      "p": 60,
       "g": "HTML, CSS, JavaScript"
     },
     {
@@ -17,8 +17,119 @@
     }
   ],
   "works": [
-    { "t": "Restaurant Website", "d": "Professional website for a company, using HTML, CSS, JavaScript, Figma, Database and others.", "i": "assets/img/work-img-5.png", "l": "#" },
-    { "t": "Design For Agriculture", "d": "Professional website for a company, using HTML, CSS, JavaScript, Figma, Database and others.", "i": "assets/img/work-img-3.png", "l": "#" },
-    { "t": "DFC Website", "d": "Church dance ministry website with an admin panel, photo albums and a songs player.", "i": "assets/img/dfcPhoto.png", "l": "https://dfcdancers.vercel.app/" }
-  ]
+    {
+      "t": "DFC Website",
+      "d": "Church dance ministry website with an admin panel, photo albums and a songs player.",
+      "i": "assets/img/dfcPhoto.png",
+      "l": "https://dfcdancers.vercel.app/"
+    },
+    {
+      "t": "Wall Art",
+      "d": "Wall art picture site that helps you see how a picture will look in your home or workspace.",
+      "i": "assets/img/wallart.png",
+      "l": "https://wall-art-rho.vercel.app/"
+    },
+    {
+      "t": "UniSort",
+      "d": "Sorts big university timetables to find class and exam times by course.",
+      "i": "assets/img/unisort.png",
+      "l": "https://unisort.vercel.app/#ex"
+    }
+  ],
+  "services": [
+    {
+      "icon": "ri-code-box-line",
+      "t": "Website Developer",
+      "d": "I build fast, responsive websites for companies and clients, working on professional, high-quality projects.",
+      "tags": "Web development, Web performance, Responsive design"
+    },
+    {
+      "icon": "ri-database-2-line",
+      "t": "Backend Developer",
+      "d": "Servers, databases and APIs that keep your product reliable as it grows.",
+      "tags": "APIs, Database, Authentication"
+    },
+    {
+      "icon": "ri-pen-nib-line",
+      "t": "Web Designer",
+      "d": "Clean interfaces that look sharp and are easy for your customers to use.",
+      "tags": "UI design, Figma, Branding"
+    },
+    {
+      "icon": "ri-search-eye-line",
+      "t": "SEO Specialist",
+      "d": "Helping your website get found, with better structure, speed and content.",
+      "tags": "Basic SEO, Web performance, Analytics"
+    }
+  ],
+  "skills": [
+    {
+      "icon": "ri-layout-4-line",
+      "t": "Frontend",
+      "items": "HTML, CSS, JavaScript, React, GitHub"
+    },
+    {
+      "icon": "ri-server-line",
+      "t": "Backend",
+      "items": "Python, Node Js, SQL"
+    },
+    {
+      "icon": "ri-palette-line",
+      "t": "Design",
+      "items": "Figma, Photoshop, Google Stitch"
+    },
+    {
+      "icon": "ri-router-line",
+      "t": "Networking",
+      "items": "Cisco, eNSP"
+    }
+  ],
+  "testimonials": [
+    {
+      "n": "Sara Ther",
+      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+    },
+    {
+      "n": "Elemar Rice",
+      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+    },
+    {
+      "n": "Rita Trent",
+      "q": "This young man is very disciplined; he delivered a professional and high-quality project. He is always in contact and active regarding time. Good work."
+    }
+  ],
+  "certificates": [
+    {
+      "t": "Red Hat Certificate",
+      "issuer": "Red Hat",
+      "date": "",
+      "i": "",
+      "l": ""
+    },
+    {
+      "t": "HCIA V1.0",
+      "issuer": "Huawei",
+      "date": "",
+      "i": "",
+      "l": ""
+    }
+  ],
+  "profile": {
+    "intro": "Hi! I'm Davis - Based in Kirinyaga",
+    "headline": "Creative Designer &",
+    "roles": "Network Engineer, Web Developer, SEO Specialist",
+    "desc": "I build designs and websites that solve problems, inspiring success.",
+    "photo": "assets/img/home-img1.png",
+    "aboutTitle": "",
+    "aboutText": ""
+  },
+  "contact": {
+    "email": "davisolvermarketing@gmail.com",
+    "phone": "+254 111 255 181",
+    "location": "Kirinyaga, Kenya",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": "",
+    "github": ""
+  }
 }

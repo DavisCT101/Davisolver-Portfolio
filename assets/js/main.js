@@ -24,7 +24,7 @@ if (homeText) {
 }
 
 /*=============== HOME TYPED JS ===============*/
-if (window.Typed) new Typed('#home-typed', { strings: ['Network Engineer', 'Web Developer', 'SEO Specialist'], typeSpeed: 80, backSpeed: 30, backDelay: 2000, loop: true })
+const startTyped = strings => window.Typed && new Typed('#home-typed', { strings, typeSpeed: 80, backSpeed: 30, backDelay: 2000, loop: true })
 
 /*=============== CONTENT (edit these lists to change the site) ===============*/
 /* "now" and "works" come from data.json, which admin.html edits. These are used if data.json can't be loaded. */
@@ -50,11 +50,35 @@ const TESTIMONIALS = [
 ]
 
 /*=============== RENDER SECTIONS ===============*/
+const list = v => String(v || '').split(',').map(x => x.trim()).filter(Boolean)
+let ICONS = {}
+function applyContent(d) {
+  SKILLS.forEach(s => Array.isArray(s.items) && s.items.forEach(([ic, n]) => ICONS[n.toLowerCase()] = ic))
+  Object.assign(ICONS, { cisco: 'ri-router-line', ensp: 'ri-node-tree', 'google stitch': 'ri-magic-line' })
+  SKILLS.forEach(s => { if (Array.isArray(s.items)) s.items = s.items.map(i => i[1]).join(',') })
+  SERVICES.forEach(s => s.tags = String(s.tags))
+  for (const [to, from] of [[SERVICES, d.services], [SKILLS, d.skills], [TESTIMONIALS, d.testimonials]]) if (from) to.splice(0, to.length, ...from)
+  const p = d.profile || {}, c = d.contact || {}
+  const text = (sel, v) => { if (v && $(sel)) $(sel).textContent = v }
+  text('.home__subtitle', p.intro); text('.home__description', p.desc); text('.about__title', p.aboutTitle); text('.about__data p', p.aboutText)
+  if (p.headline) $('.home__title').firstChild.textContent = p.headline + ' '
+  if (p.photo) $('.home__img').src = p.photo
+  const card = (a, v, href) => { if (v && a) { a.querySelector('p').textContent = v; if (href) a.href = href } }
+  card($('.contact__card[href^="mailto"]'), c.email, 'mailto:' + c.email)
+  card($('.contact__card[href^="tel"]'), c.phone, 'tel:' + String(c.phone).replace(/\s/g, ''))
+  card($$('.contact__card')[2], c.location)
+  for (const n of ['Facebook', 'Instagram', 'LinkedIn', 'GitHub']) { const u = c[n.toLowerCase()]; if (u) $(`.footer__social [aria-label="${n}"]`).href = u }
+  startTyped(list(p.roles || 'Network Engineer, Web Developer, SEO Specialist'))
+  const certs = d.certificates || []
+  $('#certificates').hidden = !certs.length
+  $('#certs-list').innerHTML = certs.map(x => `<article class="cert__card card-bg">${x.i ? `<img src="${safeUrl(x.i)}" alt="${esc(x.t)}" onerror="this.remove()">` : ''}<h3>${esc(x.t)}</h3><p>${esc([x.issuer, x.date].filter(Boolean).join(', '))}</p>${x.l ? `<a href="${safeUrl(x.l)}" target="_blank" rel="noopener">View certificate</a>` : ''}</article>`).join('')
+}
+
 function renderStatic() {
   $('#services-list').innerHTML = SERVICES.map((s, i) => `
     <div class="services__item${i === 0 ? ' open' : ''}">
       <button class="services__header" aria-expanded="${i === 0}"><i class="${s.icon} services__icon"></i><h3 class="services__title">${esc(s.t)}</h3><span class="services__arrow"><i class="ri-arrow-down-s-line"></i></span></button>
-      <div class="services__content"><div class="services__inner"><p>${esc(s.d)}</p><div class="tags">${s.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div></div></div>
+      <div class="services__content"><div class="services__inner"><p>${esc(s.d)}</p><div class="tags">${list(s.tags).map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div></div></div>
     </div>`).join('')
   $$('.services__header').forEach(h => h.addEventListener('click', () => {   // opening one closes the others
     const item = h.parentElement, was = item.classList.contains('open')
@@ -64,7 +88,7 @@ function renderStatic() {
 
   $('#skills-list').innerHTML = SKILLS.map(s => `
     <div class="skills__card"><h3 class="skills__title"><i class="${s.icon}"></i>${esc(s.t)}</h3>
-    <ul class="skills__items">${s.items.map(([ic, n]) => `<li><i class="${ic}"></i>${esc(n)}</li>`).join('')}</ul></div>`).join('')
+    <ul class="skills__items">${list(s.items).map(n => `<li><i class="${ICONS[n.toLowerCase()] || 'ri-checkbox-circle-line'}"></i>${esc(n)}</li>`).join('')}</ul></div>`).join('')
 
   const cards = TESTIMONIALS.map(t => `
     <article class="testimonials__card"><div><div class="testimonials__rate">5.0 <span>★★★★★</span></div><p style="margin-top:1.25rem">“${esc(t.q)}”</p></div>
@@ -144,9 +168,8 @@ function revealAll() {
   if (!window.ScrollReveal || matchMedia('(prefers-reduced-motion: reduce)').matches) return
   const sr = ScrollReveal({ origin: 'top', distance: '60px', duration: 1800, delay: 200 })
   sr.reveal('.home__data, .home__images, .about__container, .section__title, .section__text')
-  sr.reveal('.work__swiper, .now__card, .services__item, .skills__card, .contact__form, .contact__card, .footer__container', { interval: 100 })
+  sr.reveal('.work__swiper, .now__card, .cert__card, .services__item, .skills__card, .contact__form, .contact__card, .footer__container', { interval: 100 })
 }
 
 /*=============== START ===============*/
-renderStatic()
-loadData().then(renderData)
+loadData().then(d => { applyContent(d); renderStatic(); renderData(d) })
